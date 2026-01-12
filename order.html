@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Orders | KGL Groceries LTD</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="stylee.css">
+</head>
+
+<body>
+
+<h1>Orders Management</h1>
+
+<!-- ================= NAVBAR (SEARCH + NOTIFICATION) ================= -->
+<header class="navbar">
+    <div class="nav-left">
+        <h2>KGL Groceries</h2>
+    </div>
+    <div class="nav-center">
+        <input type="search" placeholder="Search orders, customers">
+    </div>
+    <div class="nav-right">
+        <span class="notification-icon">🔔</span>
+        <div class="user-info">
+            <img src="assets/images/user.png" alt="User Profile" width="40">
+            <span class="user-role">Manager</span>
+        </div>
+    </div>
+</header>
+
+<!-- ================= STANDARD ORDERS ================= -->
+<section class="standard-orders">
+    <h2>Standard Orders</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Order ID</th>
+                <th>Customer Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Item Name</th>
+                <th>Item Photo</th>
+                <th>Quantity</th>
+                <th>Quality</th>
+                <th>Price (Office)</th>
+                <th>Date Ordered</th>
+                <th>Status</th>
+                <th>Action</th>
+                <th>Comment</th>
+                <th>Payment Method</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>#ORD-001</td>
+                <td>John Doe</td>
+                <td>john@email.com</td>
+                <td>0700123456</td>
+                <td>Maize</td>
+                <td><img src="https://cdn.pixabay.com/photo/2023/01/25/12/48/corn-7743509_1280.jpg" width="60" alt="Maize"></td>
+                <td>5 Tons</td>
+                <td>High</td>
+                <td>UGX 2,500,000</td>
+                <td>2026-01-02</td>
+                <td>Accepted</td>
+                <td>
+                    <!-- Accept / Reject actions -->
+                    <button class="accept-btn">Accept</button>
+                    <button class="reject-btn">Reject</button>
+                </td>
+                <td>
+                    <!-- Rejection comment input appears if rejected -->
+                    <textarea placeholder="Enter rejection reason"></textarea>
+                </td>
+                <td>Bank Transfer</td>
+            </tr>
+
+            <tr>
+                <td>#ORD-002</td>
+                <td>Mary Auma</td>
+                <td>mary@email.com</td>
+                <td>0789123456</td>
+                <td>Beans</td>
+                <td><img src="https://cdn.pixabay.com/photo/2023/02/06/17/30/beans-7772449_1280.jpg" width="60" alt="Beans"></td>
+                <td>3 Tons</td>
+                <td>Medium</td>
+                <td>UGX 1,200,000</td>
+                <td>2026-01-05</td>
+                <td>Rejected</td>
+                <td>
+                    <button class="accept-btn">Accept</button>
+                    <button class="reject-btn">Reject</button>
+                </td>
+                <td>
+                    Customer requested out of stock
+                </td>
+                <td>Mobile Money</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- ================= DIFFERENT / CUSTOM ORDERS ================= -->
+<section class="different-orders">
+    <h2>Different Orders (Custom Orders)</h2>
+    <p>These are orders submitted by clients for products not listed in the standard catalog.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Order ID</th>
+                <th>Customer Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Item Name</th>
+                <th>Item Photo</th>
+                <th>Quantity</th>
+                <th>Quality</th>
+                <th>Date Requested</th>
+                <th>Status</th>
+                <th>Action</th>
+                <th>Rejection Comment</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>#DORD-001</td>
+                <td>John Doe</td>
+                <td>john@email.com</td>
+                <td>0700123456</td>
+                <td>Custom Rice</td>
+                <td><img src="https://cdn.pixabay.com/photo/2023/01/25/12/48/corn-7743509_1280.jpg" width="60" alt="Custom Rice"></td>
+                <td>10 Bags</td>
+                <td>High</td>
+                <td>2026-01-06</td>
+                <td>Pending</td>
+                <td>
+                    <button class="accept-btn">Accept</button>
+                    <button class="reject-btn">Reject</button>
+                </td>
+                <td>
+                    <!-- Manager, Director, or Sales Agent can add rejection comment -->
+                    <textarea placeholder="Enter rejection reason"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>#DORD-002</td>
+                <td>Mary Auma</td>
+                <td>mary@email.com</td>
+                <td>0789123456</td>
+                <td>Custom Lentils</td>
+                <td><img src="https://cdn.pixabay.com/photo/2020/02/05/11/39/corn-4820977_1280.jpg" width="60" alt="Custom Lentils"></td>
+                <td>5 Bags</td>
+                <td>Medium</td>
+                <td>2026-01-07</td>
+                <td>Accepted</td>
+                <td>
+                    <button class="accept-btn">Accept</button>
+                    <button class="reject-btn">Reject</button>
+                </td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+
+</section>
+
+<!-- ================= FOOTER / BACK TO DASHBOARD ================= -->
+<a href="dashboard.html">← Back to Dashboard</a>
+
+</body>
+<script src="/kgl.js"></script>
+</html>

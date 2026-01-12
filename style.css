@@ -1,0 +1,380 @@
+/* ==ROOT VARIABLES=========*/
+:root {
+    --primary: #4f8cff;
+    --secondary: #6dd5ed;
+    --accent: #845ef7;
+    --bg: #161a24;
+    --card: #1b181f;
+    --text-dark: #f6f8fa;
+    --text-muted: #f0f3fa;
+    --border: #e6e9f0;
+    --shadow: 0 12px 30px rgba(0,0,0,0.06);
+    --radius: 14px;
+    --transition: all 0.35s ease;
+}
+
+/* ==GLOBAL RESET== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+    animation: pageFade 0.6s ease;
+}
+
+@keyframes pageFade {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2, h3 {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+p {
+    color: var(--text-muted);
+}
+
+/* ==LINKS & BUTTONS== */
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.accept-btn {
+    background: linear-gradient(135deg, #5f9cff, #7bb7ff);
+}
+
+.reject-btn {
+    background: linear-gradient(135deg, #ff6b6b, #ff8787);
+}
+
+/* ==LOGIN PAGE==== */
+
+.page-container {
+    display: flex;
+    height: 100vh;
+}
+
+.login-section {
+    width: 35%;
+    background: var(--card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-wrapper {
+    width: 90%;
+    max-width: 380px;
+    animation: slideLeft 0.6s ease;
+}
+
+@keyframes slideLeft {
+    from { opacity: 0; transform: translateX(-30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-form .form-group {
+    margin-bottom: 16px;
+}
+
+.login-links {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.forgot-password-section {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background: #3a74fb;
+    border-radius: var(--radius);
+}
+
+/* ==SLIDER===== */
+
+.slider-section {
+    width: 65%;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    height: 100%;
+}
+
+.slide.active {
+    display: block;
+    animation: zoomFade 1.2s ease;
+}
+
+@keyframes zoomFade {
+    from { transform: scale(1.08); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-overlay {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: #fff;
+    max-width: 400px;
+}
+
+/* ==NAVBAR== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--card);
+    padding: 15px 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-center input {
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.user-info img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+/* ==DASHBOARD LAYOUT== */
+
+.dashboard-container {
+    display: flex;
+}
+
+.sidebar {
+    width: 230px;
+    background: var(--card);
+    min-height: 100vh;
+    border-right: 1px solid var(--border);
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 10px;
+}
+
+.sidebar li {
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+    transition: var(--transition);
+}
+
+.sidebar li:hover {
+    background: #eef3ff;
+}
+
+.dashboard-content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* ==SUMMARY CARDS (LIKE IMAGE)===== */
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.summary-card::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+}
+
+.summary-card h3 {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.summary-card p {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+/* ==TABLES== */
+
+table {
+    width: 100%;
+    background: var(--card);
+    border-collapse: collapse;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+th {
+    background: #f1f4fb;
+    font-weight: 600;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+tbody tr:hover {
+    background: #f8faff;
+}
+
+/* ==FORMS== */
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* ==NOTIFICATIONS== */
+
+.notifications-panel {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 25px;
+    width: 320px;
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 15px;
+    z-index: 1000;
+}
+
+.notifications-panel.show {
+    display: block;
+    animation: fadeDrop 0.4s ease;
+}
+
+@keyframes fadeDrop {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==CHART== */
+
+.dashboard-chart {
+    background: var(--card);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 25px;
+}
+
+/* ==FOOTER / MISC=== */
+
+canvas {
+    max-width: 100%;
+}
+.page-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.login-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-section {
+    flex: 1;
+}
+
+.image-section img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+.logo {
+    width: 90px;
+    margin-bottom: 10px;
+}

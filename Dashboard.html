@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KGL Groceries LTD | Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="stylee.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="nav-left">
+        <h2>KGL Groceries</h2>
+    </div>
+
+    <div class="nav-center">
+        <input type="search" placeholder="Search customers, orders, products">
+    </div>
+
+    <div class="nav-right">
+        <span class="notification-icon">🔔</span>
+        <div class="user-info">
+            <img src="assets/images/user.png" alt="User Profile">
+            <span class="user-role">Manager</span>
+        </div>
+    </div>
+
+</header>
+
+<div class="notifications-panel">
+
+    <div class="notifications-header">
+        <h3>Notifications</h3>
+        <span class="close-notifications">✖</span>
+    </div>
+
+    <ul class="notifications-list">
+        <li>
+            <strong>Low Stock Alert</strong>
+            <p>Maize stock is below minimum level</p>
+        </li>
+
+        <li>
+            <strong>Credit Sale Due</strong>
+            <p>John Doe owes UGX 500,000</p>
+        </li>
+
+        <li>
+            <strong>New Order</strong>
+            <p>Order #005 has been placed</p>
+        </li>
+    </ul>
+
+</div>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <ul>
+
+            <li data-role="all">
+                <a href="dashboard.html">Dashboard</a>
+            </li>
+
+            <li data-role="manager sales-agent">
+                <a href="/Sales.html">Sales</a>
+            </li>
+
+            <li data-role="manager">
+                <a href="procurement.html">Procurement</a>
+            </li>
+
+            <li data-role="sales-agent">
+                <a href="/order.html">Orders</a>
+            </li>
+
+
+            <li data-role="manager director">
+                <a href="reports.html">Reports</a>
+            </li>
+
+            <li data-role="all">
+                <a href="customers.html">Customers</a>
+            </li>
+            <li data-role="all">
+                <a href="/order.html">Orders</a>
+            </li>
+            <li data-role="all">
+                <a href="index.html">Logout</a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main class="dashboard-content">
+
+        <section class="dashboard-header">
+            <h1>KGL Dashboard Overview</h1>
+            <p>Welcome back, <span class="username">User</span></p>
+        </section>
+
+        <section class="summary-cards">
+
+            <div class="summary-card">
+                <h3>Total Customers</h3>
+                <p>120</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Total Orders</h3>
+                <p>85</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Total Sales</h3>
+                <p>UGX 15,000,000</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Low Stock Items</h3>
+                <p>3</p>
+            </div>
+
+        </section>
+<section class="dashboard-chart">
+    <h2>Sales Histogram</h2>
+    <canvas id="histogram" width="600" height="300"></canvas>
+</section>
+
+<!-- ================= LATEST STOCK ITEMS ================= -->
+<section class="dashboard-stock-summary">
+    <h2>Latest Stock Items</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Produce</th>
+                <th>Quantity</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Maize</td>
+                <td>10 Tons</td>
+                <td>New Stock</td>
+            </tr>
+
+            <tr>
+                <td>Beans</td>
+                <td>5 Tons</td>
+                <td>In Progress</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+        <!-- RECENT ACTIVITY -->
+        <section class="recent-activity">
+
+            <h2>Recent Orders</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Produce</th>
+                        <th>Quantity</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>#006</td>
+                        <td>Mary</td>
+                        <td>Beans</td>
+                        <td>4 Tons</td>
+                        <td>Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>#007</td>
+                        <td>Alex</td>
+                        <td>Maize</td>
+                        <td>6 Tons</td>
+                        <td>Pending</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+<script src="/kgl.js"></script>
+</html>

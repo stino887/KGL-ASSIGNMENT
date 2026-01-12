@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Karibu Groceries LTD | Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="stylee.css">
+    <div class="login-header">
+    <img src="/image/KGL.LOGO.png" width="250" alt="Karibu Groceries Logo" class="logo">
+   
+</div>
+
+</head>
+
+<body>
+
+<div class="page-container">
+
+    <section class="login-section">
+
+        <div class="login-wrapper">
+
+            <!-- Branding -->
+            <div class="login-header">
+                <h1>Karibu Groceries LTD</h1>
+                <p>Management System Login</p>
+            </div>
+
+            <form class="login-form">
+
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Login As</label>
+                    <select id="role" name="role" required>
+                        <option value="">Select role</option>
+                        <option value="manager">Manager</option>
+                        <option value="sales-agent">Sales Agent</option>
+                        <option value="director">Director</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="login-btn">Log In</button>
+
+            </form>
+
+            <div class="login-links">
+                <a href="#" id="forgotPasswordLink">Forgot your password?</a>
+            </div>
+
+            <div class="forgot-password-section">
+                <h3>Password Recovery</h3>
+                <p>Enter your details to recover your password</p>
+
+                <form class="recovery-form">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <button type="submit" class="recovery-btn">Recover Password</button>
+
+                </form>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="slider-section">
+        <div class="slider-container">
+            <div class="slide active">
+                <img src="https://cdn.pixabay.com/photo/2016/03/02/20/13/grocery-1232944_1280.jpg" width="70%" alt="Fresh produce baskets">
+            </div>
+            
+        </div>
+
+        <div class="slider-controls">
+            <span class="prev-slide">&#10094;</span>
+            <span class="next-slide">&#10095;</span>
+
+    </section>
+
+</div>
+
+<script src="/kgl.js"></script>
+<script src="/indexSlider.js"></script>
+
+</body>
+</html>
